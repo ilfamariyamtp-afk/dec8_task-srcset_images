@@ -1,0 +1,9 @@
+1. Blog post with 10 photos 
+
+ <img> with srcset and sizes.
+Reason: It allows the browser to choose the most suitable image size for the device, reducing file size and saving mobile data.
+
+ 2. Wide homepage banner
+
+<picture> with <source> and <img>.
+Reason: It allows us to provide different image crops for different screen sizes, making the image look better on mobile devices.
